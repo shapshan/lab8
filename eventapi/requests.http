@@ -1,0 +1,29 @@
+### Create
+POST http://localhost:8080/api/events
+Content-Type: application/json
+
+{ "title": "Spring Quiz Night", "location": "Room 301" }
+
+### List all
+GET http://localhost:8080/api/events
+
+### Search by title
+GET http://localhost:8080/api/events?title=quiz
+
+### Get one (replace 1 with your ID)
+GET http://localhost:8080/api/events/1
+
+### Update
+PUT http://localhost:8080/api/events/1
+Content-Type: application/json
+
+{ "title": "Spring Quiz Night (updated)", "location": "Room 405" }
+
+### Delete
+DELETE http://localhost:8080/api/events/1
+
+### Blank title -> 400
+POST http://localhost:8080/api/events
+Content-Type: application/json
+
+{ "title": "  ", "location": "Room 301" }
